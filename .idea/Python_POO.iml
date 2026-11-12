@@ -5,7 +5,7 @@
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/Utilidades/.venv" />
     </content>
-    <orderEntry type="jdk" jdkName="~/MEGA/VSCode/Python_POO/.venv" jdkType="Python SDK" />
+    <orderEntry type="jdk" jdkName="~/VSCode/Python_POO/.venv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
 </module>
