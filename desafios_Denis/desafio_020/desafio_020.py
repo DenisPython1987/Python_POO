@@ -15,9 +15,9 @@ class Gamer:
         apresentacao = Table(title="Ficha do Jogador", style="bold blue", width=35)
         apresentacao.add_column("Dados do Gamer", justify="center")
         apresentacao.add_row(f"Nome: {self.nome}")
-        apresentacao.add_row("-" * 32)
+        apresentacao.add_row("-" * 30)
         apresentacao.add_row(f"Nick: {self.nick}")
-        apresentacao.add_row("-" * 32)
+        apresentacao.add_row("-" * 30)
         apresentacao.add_row("Jogos favoritos:")
         for jogo in self.favoritos:
             apresentacao.add_row(jogo)
