@@ -7,7 +7,7 @@ class Funcionario(ABC):
     SALARIO_MINIMO = 1_612
     INSS = 7.5
 
-    def __init__(self, nome:str, salario_bruto:float|int, salario:float| int) -> None:
+    def __init__(self, nome:str, salario_bruto:float|int, salario:float| int=0) -> None:
         self.nome = nome
         self.salario_bruto = salario_bruto
         self.salario = salario
