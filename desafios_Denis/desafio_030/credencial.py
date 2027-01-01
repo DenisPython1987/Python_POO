@@ -19,7 +19,10 @@ class Credencial:
 
     @staticmethod
     def validar_senha(senha: str, armazenado: str) -> bool:
-        alg, n_s, r_s, p_s, salt_hex, chave_hex = armazenado.split('$')
+        partes = armazenado.split("$")
+        if len(partes) != 6:
+            return False
+        alg, n_s, r_s, p_s, salt_hex, chave_hex = partes
         if alg != "scrypt":
             return False
         salt = bytes.fromhex(salt_hex)
